@@ -6,7 +6,7 @@ import ShipmentDetail from '../pages/ShipmentDetail';
 
 export default function AppRouter() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <nav style={{ display: 'flex', gap: '16px', padding: '16px', background: '#1e293b' }}>
         <Link to="/" style={{ color: 'white', textDecoration: 'none' }}>Inicio</Link>
         <Link to="/shipments" style={{ color: 'white', textDecoration: 'none' }}>Mapa y Envíos</Link>
@@ -21,6 +21,6 @@ export default function AppRouter() {
           <Route path="/shipments/:id" element={<ShipmentDetail />} />
         </Routes>
       </main>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
